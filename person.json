@@ -1,0 +1,11 @@
+{
+    "fName": "Mari",
+    "lName": "Murakas",
+    "age": 25,
+    "email": "mari.murakas@tktk.ee",
+    "skills": [
+      "HTML/CSS",
+      "JavaScript",
+      "Git"
+  ]
+}
